@@ -40,7 +40,7 @@
   </a> 
 </p>
 
-<p align="center"><sub>🔒 = dépôt privé · accès sur demande / private repository · access on request</sub></p>
+<p align="center"><sub>🔒 = accès sur demande / access on request</sub></p>
 
 <br>
 
